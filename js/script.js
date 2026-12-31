@@ -909,7 +909,7 @@ function copyToClipboard(text) {
 
 // Open WhatsApp chat
 function openWhatsApp(message = '') {
-  const phoneNumber = '13106849767';
+  const phoneNumber = '19362440296';
   const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
   window.open(url, '_blank');
 }
